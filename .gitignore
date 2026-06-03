@@ -1,0 +1,13 @@
+.env
+node_modules/
+dist-react/
+dist-electron/
+dist-backend/
+release/
+.vite/
+*.log
+__pycache__/
+*.pyc
+backend-ts/data/*.json
+backend-ts/pets/
+backend-ts/assets/
